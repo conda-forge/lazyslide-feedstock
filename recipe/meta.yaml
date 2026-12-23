@@ -1,5 +1,5 @@
 {% set name = "lazyslide" %}
-{% set version = "0.14.0" %}
+{% set version = "0.14.1" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/lazyslide-{{ version }}.tar.gz
-  sha256: 3d9b3a58d83a385b4b269d144fa88023337dc4f3e5a942967589ac37353e0174
+  sha256: 5f09b7140007a7fa57f6b8714525acb01dfe959be173e286512bd4138b8e5413
 
 build:
   entry_points:
